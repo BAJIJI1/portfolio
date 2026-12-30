@@ -333,7 +333,7 @@ export const education = [
   {
     degree: "Bachelor's Degree in Information Technology, Major in Software Engineering",
     place: "Adventist University of Central Africa (AUCA), Kigali",
-    period: "Expected Nov 2026",
+    period: "Completed Nov 2026",
     details:
       "Related coursework: .NET, Web Technology, Java Programming, OOP, PL/SQL, DBMS, Software Testing, Data Structures & Algorithms, Mobile Programming, C Programming, Software Modelling and Design",
   },
