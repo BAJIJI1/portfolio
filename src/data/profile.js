@@ -17,7 +17,7 @@ export const profile = {
     { name: "English", level: "Fluent" },
     { name: "Kinyarwanda", level: "Native" },
   ],
-  cvPath: "/cv/Bajiji_Borah_CV%20!!.pdf",
+  cvPath: "/cv/Bajiji_Borah_CV.pdf",
   photo: "/assets/profile-photo.png",
 };
 
